@@ -68,6 +68,11 @@ The main objective is to practice SQL query writing and understand how to solve 
 ## Learning Outcomes
 - Improved SQL query writing skills.
 - Understood relational database concepts.
+
+## 👨‍💻 Author
+**Akash Maurya**
+
+Aspiring Data Analyst | SQL | Python | Power BI | Pyspark | Azure 
 - Learned how to filter and retrieve data.
 - Practiced SQL interview problem-solving techniques.
 
