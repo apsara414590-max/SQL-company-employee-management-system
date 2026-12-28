@@ -1,17 +1,15 @@
 # SQL 30 Interview Questions & Solutions
 
 ## About This Project
-This project contains 30 simple SQL interview questions with their solutions. All queries are written and executed using Microsoft SQL Server Management Studio (SSMS).
-
-The main objective is to practice SQL query writing and understand how to solve different database-related problems.
+This project contains 30 SQL interview questions with their solutions. All queries are written and executed using Microsoft SQL Server Management Studio (SSMS).
 
 ## Database Information
 **Database Name:** xyzDB
 
 ### Tables Created
-1. Employee
-2. Department
-3. Company
+1. Employee with attributes (id, name, city, department, salary)
+2. Department with attributes (id, name)
+3. Company with attributes (id, name, revenue)
 
 ## SQL Topics Covered
 
@@ -53,9 +51,7 @@ The main objective is to practice SQL query writing and understand how to solve 
 - EXCEPT
 
 ## Tools & Technologies
-- Microsoft SQL Server
-- SQL Server Management Studio (SSMS)
-- SQL
+- Microsoft SQL Server Management Studio (SSMS)
 
 ## Project Highlights
 - Created a relational database with three tables.
@@ -69,15 +65,8 @@ The main objective is to practice SQL query writing and understand how to solve 
 - Improved SQL query writing skills.
 - Understood relational database concepts.
 
-## 👨‍💻 Author
-**Akash Maurya**
-
+## Author
+Akash Maurya
 Aspiring Data Analyst | SQL | Python | Power BI | Pyspark | Azure 
 - Learned how to filter and retrieve data.
 - Practiced SQL interview problem-solving techniques.
-
-## SQL Script
-File: `30_sql_interview_queries.sql`
-
-## Author
-Akash Maurya
